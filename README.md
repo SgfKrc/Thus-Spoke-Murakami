@@ -41,7 +41,7 @@
 ```bash
 python -m pip install -r requirements.txt
 
-# 模型权重与训练数据不随仓库分发，需放到 models/ 与 data/（见「数据边界」）
+# 模型权重从 Releases 下载解压到 models/；训练数据不随仓库分发（见「数据边界」）
 python -m eval.score_five_dim --file your_text.txt
 python -m eval.score_five_dim --dir example          # 整个目录
 python -m eval.score_five_dim --groups               # 各类基准的画像
@@ -83,8 +83,9 @@ python -m eval.score_five_dim --groups               # 各类基准的画像
 ├── eval/                   评估、五维打分、章级打分、检索评估
 ├── scripts/                标注批次、校准、合并、基准
 ├── example/                示例文本（本地，不入库）
-├── models/                 已训模型（本地，不入库）
+├── models/                 已训模型（解压 Release 包，不入库）
 └── docs/
+    ├── MODELS.md           模型卡：加载方式、训练数据、已知局限
     ├── RETRIEVAL_DESIGN.md 排序 + 检索联合训练设计
     └── ANNOTATE_PROMPT.md  五维标注指令
 ```
@@ -95,7 +96,7 @@ python -m eval.score_five_dim --groups               # 各类基准的画像
 
 仓库只包含**代码与文档**。以下内容因为体积或版权原因留在本地、不入 git：
 
-- `models/`：约 2.9 GB 的模型权重（建议发布到 Releases 或模型托管平台，而不是提交进 git）
+- `models/`：约 2.9 GB 的模型权重——发布在 [Releases](https://github.com/SgfKrc/Thus-Spoke-Murakami/releases)（4 个包各约 410 MB），加载方式与已知局限见 [`docs/MODELS.md`](docs/MODELS.md)
 - `data/out/`：训练 / 验证 / 测试集、五维标注（4,882 条）、对比对——都含原文节选
 - `data/annotate/`：标注批次及其输出
 - `example/`：示例作品原文
