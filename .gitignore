@@ -1,0 +1,32 @@
+# 模型权重（约 2.9 GB）
+models/
+
+# 数据产物（含受版权保护的原文节选，且体积大）
+data/out/*
+!data/out/baselines.json
+!data/out/stats.json
+
+# 标注批次与标注输出（含原文节选）
+data/annotate/
+
+# 示例文本原文
+example/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 内部文档（不随公开仓库分发）
+AGENTS.md
+chapters_v4.md
+docs/EXPERIMENTS.md

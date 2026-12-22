@@ -1,0 +1,84 @@
+{
+  "overall": {
+    "n": 3077,
+    "mean": 19.99,
+    "std": 39.81,
+    "min": 0.01,
+    "max": 99.99,
+    "auc": 0.9951
+  },
+  "groups": {
+    "easy": {
+      "n": 1739,
+      "mean": 0.06,
+      "std": 2.38,
+      "min": 0.01,
+      "max": 99.31,
+      "auc": NaN
+    },
+    "gold": {
+      "n": 401,
+      "mean": 78.88,
+      "std": 39.95,
+      "min": 0.01,
+      "max": 99.99,
+      "auc": NaN
+    },
+    "hard": {
+      "n": 289,
+      "mean": 0.8,
+      "std": 8.02,
+      "min": 0.01,
+      "max": 98.71,
+      "auc": NaN
+    },
+    "lai": {
+      "n": 116,
+      "mean": 99.95,
+      "std": 0.29,
+      "min": 96.92,
+      "max": 99.99,
+      "auc": NaN
+    },
+    "medium": {
+      "n": 332,
+      "mean": 0.65,
+      "std": 7.77,
+      "min": 0.01,
+      "max": 99.98,
+      "auc": NaN
+    },
+    "shi": {
+      "n": 82,
+      "mean": 73.3,
+      "std": 43.22,
+      "min": 0.01,
+      "max": 99.99,
+      "auc": NaN
+    },
+    "tw": {
+      "n": 118,
+      "mean": 99.14,
+      "std": 9.14,
+      "min": 0.26,
+      "max": 99.99,
+      "auc": NaN
+    }
+  },
+  "translator_consistency": {
+    "means": {
+      "lin": 78.88,
+      "lai": 99.95,
+      "shi": 73.3,
+      "tw": 99.14
+    },
+    "gap": 26.65,
+    "pass": false
+  },
+  "checks": {
+    "网文 easy < 20": true,
+    "日轻/科幻 medium < 20": true,
+    "异作者中译 hard < 50": true,
+    "留出作品 gold ≥ 75": true
+  }
+}

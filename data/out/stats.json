@@ -1,0 +1,11 @@
+{
+  "pos_total": 5632,
+  "pos_train": 4254,
+  "pos_val": 661,
+  "pos_test": 717,
+  "neg_total": 23604,
+  "train": 12762,
+  "val": 3021,
+  "test": 3077,
+  "holdout": "海边的卡夫卡.txt"
+}
